@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.feather
+*.csv
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
